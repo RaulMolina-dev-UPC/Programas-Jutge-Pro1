@@ -1,0 +1,19 @@
+{
+	"Inicio con funcion": {
+	"prefix": "inicio funcion",
+	"body": [
+		"#include <iostream>",
+		"using namespace std;",
+		"",
+		"$0",
+		"",
+		"int main() {",
+		"\tint x;",
+		"\twhile (cin >> x) {",
+		"\t\tcout << $1(x) << endl;",
+		"\t}",
+		"}"
+	],
+	"description": "Plantilla base con bucle de lectura y llamada a funcion"
+	}
+}
