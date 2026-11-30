@@ -1,0 +1,9 @@
+{
+	"Plantilla C++ con Vectores": {
+		"prefix": "explanation",
+		"body": [
+			"/* Jutge only analaize the function*/"
+		],
+		"description": "Explica que solo analiza la funcion creada"
+	}
+}

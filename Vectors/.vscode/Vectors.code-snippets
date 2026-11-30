@@ -1,0 +1,19 @@
+{
+	"Plantilla C++ con Vectores": {
+		"prefix": "vectors",
+		"body": [
+			"#include <iostream>",
+			"#include <vector>",
+			"#include <string>",
+			"using namespace std;",
+			"",
+			"",
+			"int main() {",
+			"",
+			"\t$0",
+			"",
+			"}"
+		],
+		"description": "Inicia una plantilla básica de C++ con iostream, vector, string y main"
+	}
+}
